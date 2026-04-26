@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Virtual Environments
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+
+# IDEs
+.idea/
+.vscode/
+
+# Project Specific Data (we won't push the actual dataset or models initially to keep repo clean)
+dataset/
+*.pkl
+*.csv
+*.json
+
+# Artifacts & Logs
+*.log
+error_screenshot.png
