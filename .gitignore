@@ -12,12 +12,13 @@ __pycache__/
 .idea/
 .vscode/
 
-# Project Specific Data (we won't push the actual dataset or models initially to keep repo clean)
-dataset/
-*.pkl
-*.csv
-*.json
+# Media and Large Binaries (Keep repo clean of non-data assets)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+error_screenshot.png
 
 # Artifacts & Logs
 *.log
-error_screenshot.png

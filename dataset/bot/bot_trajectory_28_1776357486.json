@@ -1,0 +1,732 @@
+{
+  "metadata": {
+    "label": "linear_bot",
+    "device_width": 1902,
+    "device_height": 932,
+    "date_collected": "2026-04-16T16:38:06.291Z",
+    "total_time_ms": 34649,
+    "targets_clicked": 5
+  },
+  "events": [
+    {
+      "type": "mousemove",
+      "x": 980,
+      "y": 594,
+      "t": 824
+    },
+    {
+      "type": "mousemove",
+      "x": 1004,
+      "y": 588,
+      "t": 1116
+    },
+    {
+      "type": "mousemove",
+      "x": 1027,
+      "y": 582,
+      "t": 1410
+    },
+    {
+      "type": "mousemove",
+      "x": 1051,
+      "y": 576,
+      "t": 1694
+    },
+    {
+      "type": "mousemove",
+      "x": 1074,
+      "y": 569,
+      "t": 1993
+    },
+    {
+      "type": "mousemove",
+      "x": 1097,
+      "y": 563,
+      "t": 2289
+    },
+    {
+      "type": "mousemove",
+      "x": 1121,
+      "y": 557,
+      "t": 2580
+    },
+    {
+      "type": "mousemove",
+      "x": 1144,
+      "y": 551,
+      "t": 2876
+    },
+    {
+      "type": "mousemove",
+      "x": 1167,
+      "y": 545,
+      "t": 3164
+    },
+    {
+      "type": "mousemove",
+      "x": 1191,
+      "y": 539,
+      "t": 3457
+    },
+    {
+      "type": "mousemove",
+      "x": 1214,
+      "y": 533,
+      "t": 3739
+    },
+    {
+      "type": "mousemove",
+      "x": 1238,
+      "y": 527,
+      "t": 4036
+    },
+    {
+      "type": "mousemove",
+      "x": 1261,
+      "y": 520,
+      "t": 4334
+    },
+    {
+      "type": "mousemove",
+      "x": 1284,
+      "y": 514,
+      "t": 4628
+    },
+    {
+      "type": "mousemove",
+      "x": 1308,
+      "y": 508,
+      "t": 4909
+    },
+    {
+      "type": "mousemove",
+      "x": 1331,
+      "y": 502,
+      "t": 5206
+    },
+    {
+      "type": "mousemove",
+      "x": 1354,
+      "y": 496,
+      "t": 5500
+    },
+    {
+      "type": "mousemove",
+      "x": 1378,
+      "y": 490,
+      "t": 5799
+    },
+    {
+      "type": "mousemove",
+      "x": 1401,
+      "y": 484,
+      "t": 6094
+    },
+    {
+      "type": "mousemove",
+      "x": 1425,
+      "y": 478,
+      "t": 6390
+    },
+    {
+      "type": "mousemove",
+      "x": 1395,
+      "y": 448,
+      "t": 6693
+    },
+    {
+      "type": "mousedown",
+      "x": 1395,
+      "y": 448,
+      "t": 6954
+    },
+    {
+      "type": "mousedown",
+      "x": 1395,
+      "y": 448,
+      "t": 6954
+    },
+    {
+      "type": "mouseup",
+      "x": 1395,
+      "y": 448,
+      "t": 6955
+    },
+    {
+      "type": "mousemove",
+      "x": 1374,
+      "y": 438,
+      "t": 7769
+    },
+    {
+      "type": "mousemove",
+      "x": 1353,
+      "y": 429,
+      "t": 8067
+    },
+    {
+      "type": "mousemove",
+      "x": 1332,
+      "y": 419,
+      "t": 8360
+    },
+    {
+      "type": "mousemove",
+      "x": 1311,
+      "y": 410,
+      "t": 8662
+    },
+    {
+      "type": "mousemove",
+      "x": 1290,
+      "y": 400,
+      "t": 8954
+    },
+    {
+      "type": "mousemove",
+      "x": 1269,
+      "y": 390,
+      "t": 9248
+    },
+    {
+      "type": "mousemove",
+      "x": 1249,
+      "y": 381,
+      "t": 9536
+    },
+    {
+      "type": "mousemove",
+      "x": 1228,
+      "y": 371,
+      "t": 9829
+    },
+    {
+      "type": "mousemove",
+      "x": 1207,
+      "y": 361,
+      "t": 10113
+    },
+    {
+      "type": "mousemove",
+      "x": 1186,
+      "y": 352,
+      "t": 10408
+    },
+    {
+      "type": "mousemove",
+      "x": 1165,
+      "y": 342,
+      "t": 10691
+    },
+    {
+      "type": "mousemove",
+      "x": 1144,
+      "y": 333,
+      "t": 10984
+    },
+    {
+      "type": "mousemove",
+      "x": 1123,
+      "y": 323,
+      "t": 11266
+    },
+    {
+      "type": "mousemove",
+      "x": 1102,
+      "y": 313,
+      "t": 11563
+    },
+    {
+      "type": "mousemove",
+      "x": 1081,
+      "y": 304,
+      "t": 11861
+    },
+    {
+      "type": "mousemove",
+      "x": 1060,
+      "y": 294,
+      "t": 12160
+    },
+    {
+      "type": "mousemove",
+      "x": 1039,
+      "y": 284,
+      "t": 12453
+    },
+    {
+      "type": "mousemove",
+      "x": 1018,
+      "y": 275,
+      "t": 12747
+    },
+    {
+      "type": "mousemove",
+      "x": 997,
+      "y": 265,
+      "t": 13047
+    },
+    {
+      "type": "mousemove",
+      "x": 977,
+      "y": 256,
+      "t": 13342
+    },
+    {
+      "type": "mousemove",
+      "x": 1007,
+      "y": 286,
+      "t": 13637
+    },
+    {
+      "type": "mousedown",
+      "x": 1007,
+      "y": 286,
+      "t": 13890
+    },
+    {
+      "type": "mousedown",
+      "x": 1007,
+      "y": 286,
+      "t": 13890
+    },
+    {
+      "type": "mouseup",
+      "x": 1007,
+      "y": 286,
+      "t": 13892
+    },
+    {
+      "type": "mousemove",
+      "x": 988,
+      "y": 294,
+      "t": 14722
+    },
+    {
+      "type": "mousemove",
+      "x": 969,
+      "y": 301,
+      "t": 15016
+    },
+    {
+      "type": "mousemove",
+      "x": 950,
+      "y": 309,
+      "t": 15307
+    },
+    {
+      "type": "mousemove",
+      "x": 931,
+      "y": 316,
+      "t": 15605
+    },
+    {
+      "type": "mousemove",
+      "x": 911,
+      "y": 324,
+      "t": 15899
+    },
+    {
+      "type": "mousemove",
+      "x": 892,
+      "y": 331,
+      "t": 16180
+    },
+    {
+      "type": "mousemove",
+      "x": 873,
+      "y": 339,
+      "t": 16463
+    },
+    {
+      "type": "mousemove",
+      "x": 854,
+      "y": 347,
+      "t": 16758
+    },
+    {
+      "type": "mousemove",
+      "x": 835,
+      "y": 354,
+      "t": 17041
+    },
+    {
+      "type": "mousemove",
+      "x": 816,
+      "y": 362,
+      "t": 17338
+    },
+    {
+      "type": "mousemove",
+      "x": 797,
+      "y": 369,
+      "t": 17629
+    },
+    {
+      "type": "mousemove",
+      "x": 778,
+      "y": 377,
+      "t": 17952
+    },
+    {
+      "type": "mousemove",
+      "x": 758,
+      "y": 384,
+      "t": 18239
+    },
+    {
+      "type": "mousemove",
+      "x": 739,
+      "y": 392,
+      "t": 18523
+    },
+    {
+      "type": "mousemove",
+      "x": 720,
+      "y": 400,
+      "t": 18814
+    },
+    {
+      "type": "mousemove",
+      "x": 701,
+      "y": 407,
+      "t": 19103
+    },
+    {
+      "type": "mousemove",
+      "x": 682,
+      "y": 415,
+      "t": 19392
+    },
+    {
+      "type": "mousemove",
+      "x": 663,
+      "y": 422,
+      "t": 19677
+    },
+    {
+      "type": "mousemove",
+      "x": 644,
+      "y": 430,
+      "t": 19971
+    },
+    {
+      "type": "mousemove",
+      "x": 625,
+      "y": 438,
+      "t": 20269
+    },
+    {
+      "type": "mousemove",
+      "x": 625,
+      "y": 438,
+      "t": 20566
+    },
+    {
+      "type": "mousedown",
+      "x": 625,
+      "y": 438,
+      "t": 20827
+    },
+    {
+      "type": "mousedown",
+      "x": 625,
+      "y": 438,
+      "t": 20827
+    },
+    {
+      "type": "mouseup",
+      "x": 625,
+      "y": 438,
+      "t": 20829
+    },
+    {
+      "type": "mousemove",
+      "x": 627,
+      "y": 437,
+      "t": 21646
+    },
+    {
+      "type": "mousemove",
+      "x": 628,
+      "y": 437,
+      "t": 21931
+    },
+    {
+      "type": "mousemove",
+      "x": 630,
+      "y": 436,
+      "t": 22228
+    },
+    {
+      "type": "mousemove",
+      "x": 631,
+      "y": 435,
+      "t": 22526
+    },
+    {
+      "type": "mousemove",
+      "x": 633,
+      "y": 435,
+      "t": 22816
+    },
+    {
+      "type": "mousemove",
+      "x": 634,
+      "y": 434,
+      "t": 23111
+    },
+    {
+      "type": "mousemove",
+      "x": 636,
+      "y": 433,
+      "t": 23408
+    },
+    {
+      "type": "mousemove",
+      "x": 638,
+      "y": 433,
+      "t": 23702
+    },
+    {
+      "type": "mousemove",
+      "x": 639,
+      "y": 432,
+      "t": 23984
+    },
+    {
+      "type": "mousemove",
+      "x": 641,
+      "y": 431,
+      "t": 24281
+    },
+    {
+      "type": "mousemove",
+      "x": 642,
+      "y": 431,
+      "t": 24569
+    },
+    {
+      "type": "mousemove",
+      "x": 644,
+      "y": 430,
+      "t": 24862
+    },
+    {
+      "type": "mousemove",
+      "x": 645,
+      "y": 429,
+      "t": 25163
+    },
+    {
+      "type": "mousemove",
+      "x": 647,
+      "y": 429,
+      "t": 25451
+    },
+    {
+      "type": "mousemove",
+      "x": 649,
+      "y": 428,
+      "t": 25733
+    },
+    {
+      "type": "mousemove",
+      "x": 650,
+      "y": 427,
+      "t": 26015
+    },
+    {
+      "type": "mousemove",
+      "x": 652,
+      "y": 427,
+      "t": 26302
+    },
+    {
+      "type": "mousemove",
+      "x": 653,
+      "y": 426,
+      "t": 26604
+    },
+    {
+      "type": "mousemove",
+      "x": 655,
+      "y": 425,
+      "t": 26890
+    },
+    {
+      "type": "mousemove",
+      "x": 657,
+      "y": 425,
+      "t": 27182
+    },
+    {
+      "type": "mousemove",
+      "x": 657,
+      "y": 425,
+      "t": 27490
+    },
+    {
+      "type": "mousedown",
+      "x": 657,
+      "y": 425,
+      "t": 27747
+    },
+    {
+      "type": "mousedown",
+      "x": 657,
+      "y": 425,
+      "t": 27747
+    },
+    {
+      "type": "mouseup",
+      "x": 657,
+      "y": 425,
+      "t": 27749
+    },
+    {
+      "type": "mousemove",
+      "x": 642,
+      "y": 442,
+      "t": 28560
+    },
+    {
+      "type": "mousemove",
+      "x": 627,
+      "y": 459,
+      "t": 28853
+    },
+    {
+      "type": "mousemove",
+      "x": 612,
+      "y": 477,
+      "t": 29139
+    },
+    {
+      "type": "mousemove",
+      "x": 597,
+      "y": 494,
+      "t": 29433
+    },
+    {
+      "type": "mousemove",
+      "x": 582,
+      "y": 511,
+      "t": 29721
+    },
+    {
+      "type": "mousemove",
+      "x": 567,
+      "y": 528,
+      "t": 30016
+    },
+    {
+      "type": "mousemove",
+      "x": 552,
+      "y": 546,
+      "t": 30312
+    },
+    {
+      "type": "mousemove",
+      "x": 537,
+      "y": 563,
+      "t": 30604
+    },
+    {
+      "type": "mousemove",
+      "x": 522,
+      "y": 580,
+      "t": 30887
+    },
+    {
+      "type": "mousemove",
+      "x": 507,
+      "y": 597,
+      "t": 31166
+    },
+    {
+      "type": "mousemove",
+      "x": 492,
+      "y": 614,
+      "t": 31450
+    },
+    {
+      "type": "mousemove",
+      "x": 477,
+      "y": 632,
+      "t": 31746
+    },
+    {
+      "type": "mousemove",
+      "x": 462,
+      "y": 649,
+      "t": 32027
+    },
+    {
+      "type": "mousemove",
+      "x": 447,
+      "y": 666,
+      "t": 32324
+    },
+    {
+      "type": "mousemove",
+      "x": 432,
+      "y": 683,
+      "t": 32618
+    },
+    {
+      "type": "mousemove",
+      "x": 417,
+      "y": 701,
+      "t": 32900
+    },
+    {
+      "type": "mousemove",
+      "x": 402,
+      "y": 718,
+      "t": 33197
+    },
+    {
+      "type": "mousemove",
+      "x": 387,
+      "y": 735,
+      "t": 33498
+    },
+    {
+      "type": "mousemove",
+      "x": 372,
+      "y": 752,
+      "t": 33789
+    },
+    {
+      "type": "mousemove",
+      "x": 357,
+      "y": 770,
+      "t": 34088
+    },
+    {
+      "type": "mousemove",
+      "x": 356,
+      "y": 769,
+      "t": 34385
+    },
+    {
+      "type": "mousedown",
+      "x": 356,
+      "y": 769,
+      "t": 34647
+    },
+    {
+      "type": "mousedown",
+      "x": 356,
+      "y": 769,
+      "t": 34647
+    },
+    {
+      "type": "mouseup",
+      "x": 356,
+      "y": 769,
+      "t": 34649
+    }
+  ]
+}
